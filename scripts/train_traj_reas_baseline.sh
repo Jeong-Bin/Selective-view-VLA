@@ -34,4 +34,5 @@ torchrun --standalone --nproc_per_node="$NPROC" \
 # 단일 학습
 # CUDA_VISIBLE_DEVICES=0 python -m training.train_traj_reas --vlm-mode full --reas-weight 0.5 --epochs 5 --batch-size 1
 
-
+# EVAL
+# CUDA_VISIBLE_DEVICES=0 python -m evaluation.eval_trajectory --adapter ../results/traj_reas/20260727_113742_temp_base_s+d+cf_seed1/model --tag trajectory_rerun
